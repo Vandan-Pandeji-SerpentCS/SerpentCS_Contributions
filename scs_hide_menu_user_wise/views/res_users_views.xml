@@ -9,19 +9,13 @@
             <xpath expr="//notebook" position="inside">
                 <page
                     string="Hide Specific Menu"
-                    name='hide_menu_user_wise'
+                    name="hide_menu_user_wise"
                     invisible="is_admin"
                     groups="base.group_system"
                 >
-                    <list>
-                        <field name="hide_menu_ids" />
-                    </list>
+                    <field name="hide_menu_ids" nolabel="1" />
                 </page>
             </xpath>
-            <!-- Make the is_admin field invisible in the form view -->
-            <field name="name" position="after">
-                <field name="is_admin" invisible="1" />
-            </field>
         </field>
     </record>
 
@@ -33,9 +27,7 @@
         <field name="arch" type="xml">
             <xpath expr="//notebook" position="inside">
                 <page string="Restrict Users" name="restrict_users">
-                    <list>
-                        <field name="restrict_user_ids" />
-                    </list>
+                    <field name="restrict_user_ids" nolabel="1" />
                 </page>
             </xpath>
         </field>
